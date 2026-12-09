@@ -1,0 +1,66 @@
+# curtain_wall_node materials
+# units: millimeters
+
+newmtl steel_q235
+Ka 0.08 0.08 0.08
+Kd 0.200 0.220 0.240
+Ks 0.450 0.470 0.500
+Ns 90
+d 1.00
+illum 2
+
+newmtl steel_q345
+Ka 0.08 0.08 0.08
+Kd 0.270 0.300 0.330
+Ks 0.550 0.580 0.600
+Ns 110
+d 1.00
+illum 2
+
+newmtl stainless
+Ka 0.08 0.08 0.08
+Kd 0.730 0.760 0.800
+Ks 0.950 0.960 0.970
+Ns 260
+d 1.00
+illum 2
+
+newmtl bolt
+Ka 0.08 0.08 0.08
+Kd 0.620 0.650 0.690
+Ks 0.900 0.920 0.940
+Ns 230
+d 1.00
+illum 2
+
+newmtl nylon
+Ka 0.08 0.08 0.08
+Kd 0.860 0.820 0.710
+Ks 0.200 0.200 0.180
+Ns 30
+d 0.92
+illum 2
+
+newmtl epdm
+Ka 0.08 0.08 0.08
+Kd 0.110 0.115 0.120
+Ks 0.080 0.080 0.080
+Ns 12
+d 1.00
+illum 2
+
+newmtl silicone
+Ka 0.08 0.08 0.08
+Kd 0.190 0.210 0.220
+Ks 0.160 0.170 0.180
+Ns 35
+d 0.62
+illum 2
+
+newmtl glass
+Ka 0.08 0.08 0.08
+Kd 0.630 0.880 0.840
+Ks 0.850 0.950 0.930
+Ns 300
+d 0.35
+illum 2

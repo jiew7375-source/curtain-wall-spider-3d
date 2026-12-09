@@ -14,7 +14,8 @@
 
 
 **1. 装配体尺寸标注与 X 轴剖切断面（验证螺栓、EPDM 垫片与玻璃配合）**
-<img width="1606" height="1217" alt="image" src="https://github.com/user-attachments/assets/5fed0449-8d3c-4e0e-b6fd-8b2eff9e93fb" />
+<img width="1371" height="1258" alt="image" src="https://github.com/user-attachments/assets/7fc24ab6-8905-47d5-8685-38cdf95d5e90" />
+
 
 
 **2. 45% 爆炸图拆解（查看各构件层级与 12mm 硅酮十字胶缝）**
